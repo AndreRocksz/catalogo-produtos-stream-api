@@ -1,0 +1,15 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Arquivos compilados
+out/
+*.class
+
+# Diretórios de build
+build/
+target/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
